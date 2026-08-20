@@ -14,21 +14,31 @@ Gosto de construir projetos práticos para aprender e resolver problemas reais �
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
   <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white"/>
 </div>
 
 ---
 
-## Projetos
+## No que estou trabalhando agora
 
-| Projeto | Descrição |
-|---------|-----------|
-| [EverestFrags](https://github.com/Adrian9742/EverestFrags) | Tracker de CS2 para grupos de amigos — ranking por métricas reais e sorteio equilibrado de times |
-| [VoxLog](https://github.com/Adrian9742/VoxLog) | Transcritor de entrevistas que roda localmente, sem enviar dados para a nuvem |
-| [BurgerOS](https://github.com/Adrian9742/BurgerOS) | Sistema de gestão para hamburgueria — pedidos, cozinha, estoque e financeiro |
-| [medbase](https://github.com/Adrian9742/medbase) | Enciclopédia médica com busca integrada em Wikipedia, PubChem e OpenFDA |
-| [contador-agua](https://github.com/Adrian9742/contador-agua) | Contador de água diário com streak de dias e modo dark/light |
+| Projeto | Descrição | |
+|---------|-----------|---|
+| **[Edital do Dia](https://editaldodia.com.br)** | Monitora o Diário Oficial da União e os diários estaduais e avisa no minuto em que um edital de concurso é publicado — busca, calendário e plano de estudos. React 19 + Supabase Edge Functions + Mercado Pago | 🌐 no ar |
+| **[EverestFrags](https://adrian9742.github.io/EverestFrags/)** | Tracker de CS2 para grupos de amigos — ranking por métricas reais de demo e sorteio equilibrado de times. FastAPI + React + PostgreSQL | 🌐 demo |
+| **[contador-agua](https://github.com/Adrian9742/contador-agua)** | App web que lembra de beber água — garrafa animada, streak de dias, histórico de 30 dias e sincronia na nuvem | 🌐 [no ar](https://contador-agua.vercel.app) |
+| **FreshInvest** | Controle financeiro pessoal e de investimentos, local-first: roda inteiro no navegador, sem login e sem servidor. PWA instalável | 🔒 privado |
+
+## Outros projetos
+
+| Projeto | Descrição | |
+|---------|-----------|---|
+| [medbase](https://github.com/Adrian9742/medbase) | Enciclopédia médica com busca integrada em Wikipedia, PubChem e OpenFDA | 📦 |
+| [VoxLog](https://github.com/Adrian9742/VoxLog) | Transcritor de entrevistas que roda localmente, sem enviar dados para a nuvem | 📦 |
+| BurgerOS | Sistema de gestão para hamburgueria — pedidos, cozinha, estoque e financeiro. Electron + FastAPI | 🔒 privado |
 
 ---
 
