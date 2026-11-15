@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Adrian Souza (@Adrian9742) — Software Engineer DarkTech Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="75%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <radialGradient id="glow-cyan" cx="18%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-violet" cx="85%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-emerald" cx="48%" cy="75%" r="40%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="tech-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.45"/>
+      <circle cx="0" cy="0" r="1" fill="#38BDF8" fill-opacity="0.22"/>
+    </pattern>
+
+    <clipPath id="outer-clip">
+      <rect x="1" y="1" width="1198" height="318" rx="16"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+      @keyframes shimmerSweep {
+        0% { transform: translateX(-300px); opacity: 0; }
+        25% { opacity: 0.85; }
+        75% { opacity: 0.85; }
+        100% { transform: translateX(1200px); opacity: 0; }
+      }
+      .pulse {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+      .shimmer {
+        animation: shimmerSweep 6s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#outer-clip)">
+    <!-- Background layers -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#tech-grid)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-cyan)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-violet)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glow-emerald)"/>
+
+    <!-- Top accent bar + animated shimmer -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-line)"/>
+    <rect x="0" y="0" width="240" height="3" fill="#FFFFFF" fill-opacity="0.55" class="shimmer"/>
+
+    <!-- Left Hero Content -->
+    <g transform="translate(52, 46)">
+      <!-- Top breadcrumb pill -->
+      <rect x="0" y="0" width="402" height="28" rx="14" fill="#111827" stroke="#263244" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#34D399" class="pulse"/>
+      <text x="29" y="18" class="mono" font-size="12" fill="#94A3B8" letter-spacing="0.4">
+        <tspan fill="#38BDF8">~/adrian9742</tspan>  ·  LOANDA, PR — BRASIL  ·  PT-BR / EN
+      </text>
+
+      <!-- Name -->
+      <text x="0" y="80" class="sans" font-size="46" font-weight="800" fill="url(#name-grad)" letter-spacing="-1">Adrian Souza</text>
+
+      <!-- Headlines -->
+      <text x="0" y="116" class="sans" font-size="18.5" font-weight="600" fill="#E2E8F0">
+        Software Engineer · Fullstack SaaS, AI Pipelines &amp; Desktop Systems
+      </text>
+      <text x="0" y="144" class="sans" font-size="14.5" fill="#94A3B8">
+        Construindo produtos reais em produção — Web, Desktop (Rust/Tauri) &amp; AppSec
+      </text>
+
+      <!-- Bottom Tech Pills -->
+      <g transform="translate(0, 180)">
+        <rect x="0" y="0" width="160" height="34" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="16" cy="17" r="4" fill="#38BDF8"/>
+        <text x="28" y="21.5" class="mono" font-size="12" fill="#E2E8F0">TypeScript · React</text>
+
+        <rect x="172" y="0" width="152" height="34" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="188" cy="17" r="4" fill="#34D399"/>
+        <text x="200" y="21.5" class="mono" font-size="12" fill="#E2E8F0">Python · FastAPI</text>
+
+        <rect x="336" y="0" width="144" height="34" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="352" cy="17" r="4" fill="#F59E0B"/>
+        <text x="364" y="21.5" class="mono" font-size="12" fill="#E2E8F0">Rust · Tauri v2</text>
+
+        <rect x="492" y="0" width="154" height="34" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
+        <circle cx="508" cy="17" r="4" fill="#A78BFA"/>
+        <text x="520" y="21.5" class="mono" font-size="12" fill="#E2E8F0">Supabase · Cloud</text>
+      </g>
+    </g>
+
+    <!-- Right DarkTech Terminal Card -->
+    <g transform="translate(756, 38)">
+      <rect x="0" y="0" width="394" height="244" rx="12" fill="#090D16" fill-opacity="0.92" stroke="#263244" stroke-width="1.2"/>
+      <!-- Title bar -->
+      <path d="M 0 12 Q 0 0 12 0 L 382 0 Q 394 0 394 12 L 394 34 L 0 34 Z" fill="#111827"/>
+      <line x1="0" y1="34" x2="394" y2="34" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="18" cy="17" r="5" fill="#EF4444" fill-opacity="0.85"/>
+      <circle cx="36" cy="17" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+      <circle cx="54" cy="17" r="5" fill="#10B981" fill-opacity="0.85"/>
+      <text x="197" y="21" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">adrian@dev: ~/profile.ts</text>
+
+      <!-- Code body -->
+      <text x="20" y="64" class="mono" font-size="12.5" fill="#E2E8F0">
+        <tspan fill="#38BDF8">const</tspan> <tspan fill="#F8FAFC">adrian</tspan> <tspan fill="#64748B">=</tspan> <tspan fill="#94A3B8">{</tspan>
+      </text>
+      <text x="20" y="90" class="mono" font-size="12.5" fill="#E2E8F0">
+        <tspan fill="#A78BFA">  role</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#34D399">"Software Engineer"</tspan><tspan fill="#64748B">,</tspan>
+      </text>
+      <text x="20" y="116" class="mono" font-size="12.5" fill="#E2E8F0">
+        <tspan fill="#A78BFA">  building</tspan><tspan fill="#64748B">:</tspan> [<tspan fill="#34D399">"Edital do Dia"</tspan>, <tspan fill="#34D399">"Clipa Aí"</tspan>]<tspan fill="#64748B">,</tspan>
+      </text>
+      <text x="20" y="142" class="mono" font-size="12.5" fill="#E2E8F0">
+        <tspan fill="#A78BFA">  focus</tspan><tspan fill="#64748B">:</tspan> [<tspan fill="#FBBF24">"SaaS"</tspan>, <tspan fill="#FBBF24">"AI Video"</tspan>, <tspan fill="#FBBF24">"AppSec"</tspan>]<tspan fill="#64748B">,</tspan>
+      </text>
+      <text x="20" y="168" class="mono" font-size="12.5" fill="#E2E8F0">
+        <tspan fill="#A78BFA">  degree</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#34D399">"Software Eng. · 6º sem"</tspan>
+      </text>
+      <text x="20" y="194" class="mono" font-size="12.5" fill="#94A3B8">};</text>
+
+      <!-- Terminal footer -->
+      <line x1="0" y1="212" x2="394" y2="212" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="22" cy="228" r="4" fill="#34D399" class="pulse"/>
+      <text x="34" y="232" class="mono" font-size="11" fill="#94A3B8">
+        <tspan fill="#34D399" font-weight="700">ONLINE</tspan>  ·  Shipping web, desktop &amp; security tools
+      </text>
+    </g>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="16" fill="none" stroke="#30363D" stroke-width="1.2"/>
+</svg>
